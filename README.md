@@ -19,7 +19,7 @@ Greek IRIS payment QR code generator for Flutter. Validate AFM (Greek VAT/Tax ID
 
 ```yaml
 dependencies:
-  iris_payment: ^0.3.0
+  iris_payment: ^0.3.1
 ```
 
 Requires Flutter 3.47 or newer. The widgets are built on [material_ui](https://pub.dev/packages/material_ui), the Material library that replaced `package:flutter/material.dart`, and read its `Theme` (the error color of the invalid AFM text, the card's `CardThemeData`). Use `package:material_ui/material_ui.dart` in your app too. An app still on `package:flutter/material.dart` stays on `iris_payment: ^0.2.0`.

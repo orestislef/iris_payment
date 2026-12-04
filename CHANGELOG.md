@@ -1,3 +1,10 @@
+## 0.3.1
+
+- `material_ui` raised to `^1.12.0`. No code change was needed.
+- The example is now a full app in `example/` that runs on Android and web, instead of a single file. It shows the payment card, the AFM field with validation, the plain QR, PNG export and a dynamic QR.
+- Added a screenshot of the payment card to the pub.dev page.
+- No change to the API or the output.
+
 ## 0.3.0
 
 - The widgets moved from `package:flutter/material.dart` to [material_ui](https://pub.dev/packages/material_ui). Flutter 3.47 deprecated its own Material library for the material_ui package, and the two have different `Theme`, `Material` and `Card` types. An app on material_ui was not seen by the widgets: the invalid AFM text took its error color from a default theme, and `IrisPaymentCard` ignored the app's `CardThemeData`.
